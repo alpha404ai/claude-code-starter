@@ -25,4 +25,4 @@ Copy this folder into a new project. Claude Code gets good habits from the first
 
 Claude made the same mistake twice? Tell it: *"Add a rule to CLAUDE.md so this doesn't happen again. One line."* After a month the file knows you.
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
